@@ -1,0 +1,93 @@
+﻿<!DOCTYPE html>
+<html lang="af">
+<head>
+  <!-- Meta Tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="’n Romantiese liefdesbrief vir Kaitlin, met ’n boodskap van liefde">
+  <meta name="author" content="Shaund">
+  <meta name="theme-color" content="#ffe">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="My Liefste, Kaitlin">
+  <meta property="og:description" content="’n Romantiese liefdesbrief en aftelling">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://love.qzydustin.com">
+
+  <!-- Title & Resources -->
+  <title>My Liefste, Kaitlin</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script src="config.js"></script>
+</head>
+<body>
+  <!-- Background Music -->
+  <audio loop id="bgm" preload="auto" aria-label="Background music">
+    <source src="c:\Users\shaun\Downloads\Yoke Lore - Beige (Official Video).mp3" type="audio/mpeg">
+  </audio>
+  
+  <!-- Main Container -->
+  <div id="viewport">
+    <div id="main">
+      <!-- Love Letter Content -->
+      <div id="letter" role="article">
+        <h1>My Liefste, Kaitlin</h1>
+        <p>
+          My liefste,<br>
+          Jy is die lig wat deur my vensters stroom,<br>
+          ’n sonsopkoms wat elke donkerte verdroom.<br>
+          Waar haat sy koue vingers uitsteek,<br>
+          is jy die warmte wat my hart laat week.<br><br>
+
+          Jou oë is sterre wat my nag verlig,<br>
+          jou stem die lied wat my siel besit.<br>
+          Elke woord wat jy fluister,<br>
+          is ’n gebed wat my hoop herstel,<br>
+          ’n belofte dat liefde altyd oorwin,<br>
+          selfs waar haat sy gif probeer vertel.<br><br>
+
+          Ek skryf jou naam op die winde,<br>
+          ek plant jou glimlag in die aarde,<br>
+          sodat elke blom wat oopmaak,<br>
+          jou liefde kan dra en bewaar.<br><br>
+
+          Haat mag skree, maar dit is leeg,<br>
+          liefde fluister, en dit is genoeg.<br>
+          Want jy, my hart, is die antwoord,<br>
+          die rede waarom ek glo:<br>
+          dat liefde sterker is as enige storm,<br>
+          en dat ons saam die wêreld kan vorm.<br><br>
+
+          Vir ewig joune,<br>
+          in elke asem, elke gebed,<br>
+          my liefde is ’n boodskap vir haat —<br>
+          ’n stille oorwinning,<br>
+          ’n ewige lied van jou en my.
+        </p>
+      </div>
+      
+      <!-- Time Counter -->
+      <div id="clock-box" role="timer">
+        <div id="clock-text">Aftelling tot ons dag:</div>
+        <div id="clock"></div>
+      </div>
+      
+      <!-- Ground Canvas -->
+      <canvas id="ground-canvas" aria-hidden="true"></canvas>
+
+      <!-- Static Canvas (tree) -->
+      <canvas id="static-canvas" aria-hidden="true"></canvas>
+
+      <!-- Dynamic Canvas (falling hearts) -->
+      <canvas id="canvas" aria-label="Animated tree with hearts"></canvas>
+    </div>
+  </div>
+  
+  <!-- Main Script -->
+  <script src="js/geometry.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/tree.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
